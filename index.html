@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apyron Technologies India</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  @keyframes bearing-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  .bearing-balls { transform-origin: 200px 200px; animation: bearing-spin 6s linear infinite; }
+  .bearing-cage { transform-origin: 200px 200px; animation: bearing-spin 6s linear infinite; }
+  .page { display: none; }
+  .page.active { display: block; }
+</style>
+</head>
+<body>
+<div style="background:#fff;min-height:100vh;font-family:'Source Sans 3',sans-serif;color:#1c2226;">
+
+  <div style="border-bottom:1px solid #e8eaeb;position:sticky;top:0;background:#fff;z-index:10;">
+    <div style="display:flex;align-items:center;justify-content:flex-start;padding:22px 56px 10px;">
+      <a href="#home" style="display:flex;align-items:center;gap:16px;text-decoration:none;">
+        <img src="https://static.wixstatic.com/media/82243f_54b2297cdc2c4d8e8a0baf6eeb6345ca~mv2.png" style="height:84px;" alt="Apyron logo">
+        <span style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:clamp(18px,3.4vw,42px);color:#3a4550;white-space:nowrap;flex-shrink:0;">APYRON TECHNOLOGIES</span>
+      </a>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 56px;border-top:1px solid #e8eaeb;">
+      <div style="display:flex;gap:34px;font-size:14px;color:#4a5157;font-weight:600;">
+        <a href="#home" data-nav="home" style="color:#4a5157;text-decoration:none;">Home</a>
+        <a href="#about" data-nav="about" style="color:#4a5157;text-decoration:none;">About</a>
+        <a href="#products" data-nav="products" style="color:#4a5157;text-decoration:none;">Products</a>
+        <a href="#clients" data-nav="clients" style="color:#4a5157;text-decoration:none;">Clients</a>
+        <a href="#contact" data-nav="contact" style="color:#4a5157;text-decoration:none;">Contact Us</a>
+      </div>
+      <a href="#contact" style="background:#3a4550;color:#fff;font-weight:600;font-size:13px;padding:11px 24px;border-radius:2px;text-decoration:none;">Contact Us</a>
+    </div>
+  </div>
+
+  <div id="page-home" class="page"><div style="display:grid;grid-template-columns:1.1fr 0.9fr;background:#f4f5f5;">
+    <div style="padding:100px 56px;">
+      <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:22px;">AUTHORISED DISTRIBUTOR · INDIA</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:48px;line-height:1.15;color:#1c2226;letter-spacing:-0.01em;">Trusted industrial solutions for steel &amp; power, since 2001.</div>
+      <div style="font-size:17px;line-height:1.7;color:#5a6167;margin-top:24px;max-width:480px;">Delivering bearings, seals, lubricants and automation systems as the approved channel partner for NBC, Freudenberg, Danieli and Rollon by Timken across Eastern India.</div>
+      <div style="display:flex;gap:14px;margin-top:36px;">
+        <a href="#products" style="background:#3a4550;color:#fff;font-weight:600;font-size:15px;padding:15px 28px;border-radius:2px;text-decoration:none;">View Products</a>
+        <a href="#about" style="border:1px solid #cdd1d3;color:#3a4550;font-weight:600;font-size:15px;padding:15px 28px;border-radius:2px;text-decoration:none;">About Apyron</a>
+      </div>
+    </div>
+    <div style="padding:56px 56px 56px 0;display:flex;align-items:center;justify-content:center;">
+      <div style="width:100%;aspect-ratio:1/1;max-width:440px;display:flex;align-items:center;justify-content:center;">
+        <svg viewBox="0 0 400 400" style="width:86%;height:86%;">
+          <defs>
+            <radialGradient id="ballGrad" cx="35%" cy="30%" r="75%">
+              <stop offset="0%" stop-color="#dee1e3"/>
+              <stop offset="45%" stop-color="#aeb4b7"/>
+              <stop offset="100%" stop-color="#5a6167"/>
+            </radialGradient>
+            <linearGradient id="raceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8c9297"/>
+              <stop offset="100%" stop-color="#3a4550"/>
+            </linearGradient>
+            <linearGradient id="hubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#6b7278"/>
+              <stop offset="100%" stop-color="#3a4550"/>
+            </linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="182" fill="none" stroke="url(#raceGrad)" stroke-width="16"/>
+          <circle cx="200" cy="200" r="182" fill="none" stroke="#fff" stroke-width="1" opacity="0.3"/>
+          <circle cx="200" cy="200" r="92" fill="none" stroke="url(#raceGrad)" stroke-width="16"/>
+          <circle cx="200" cy="200" r="92" fill="none" stroke="#fff" stroke-width="1" opacity="0.3"/>
+          <g class="bearing-cage">
+            <circle cx="200" cy="200" r="137" fill="none" stroke="#cdd1d3" stroke-width="2" stroke-dasharray="3 11"/>
+          </g>
+          <g class="bearing-balls">
+            <circle cx="200" cy="63" r="22" fill="url(#ballGrad)"/>
+            <circle cx="304" cy="96" r="22" fill="url(#ballGrad)"/>
+            <circle cx="337" cy="200" r="22" fill="url(#ballGrad)"/>
+            <circle cx="304" cy="304" r="22" fill="url(#ballGrad)"/>
+            <circle cx="200" cy="337" r="22" fill="url(#ballGrad)"/>
+            <circle cx="96" cy="304" r="22" fill="url(#ballGrad)"/>
+            <circle cx="63" cy="200" r="22" fill="url(#ballGrad)"/>
+            <circle cx="96" cy="96" r="22" fill="url(#ballGrad)"/>
+          </g>
+          <circle cx="200" cy="200" r="38" fill="url(#hubGrad)"/>
+          <circle cx="200" cy="200" r="38" fill="none" stroke="#fff" stroke-width="1" opacity="0.3"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRINCIPALS STRIP -->
+  <div style="padding:36px 56px;border-bottom:1px solid #e8eaeb;">
+    <div style="font-size:12px;color:#8c9295;letter-spacing:0.08em;margin-bottom:20px;">OUR PRINCIPALS</div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
+      <img src="https://static.wixstatic.com/media/82243f_66f31d885dfc422ba5585987518e18f6~mv2.png" style="height:42px;" alt="NBC Bearings">
+      <img src="https://static.wixstatic.com/media/82243f_d679c59b32f64bc0b66ab063b5b4bdcb~mv2.jpg" style="height:36px;" alt="Freudenberg NOK">
+      <img src="https://static.wixstatic.com/media/82243f_0a480b79c4a04bf4bfcfb31075d356a9~mv2.png" style="height:32px;" alt="Klüber Lubrication">
+      <img src="https://static.wixstatic.com/media/82243f_d6fd8b93ebff451a85db9eeaf4a9a3d4~mv2.png" style="height:22px;" alt="Danieli">
+      <img src="https://static.wixstatic.com/media/82243f_35807780ad6949f4b7bef7c8370e5902~mv2.png" style="height:40px;" alt="Rollon by Timken">
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div style="padding:90px 56px;background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:64px;">
+    <div>
+      <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:16px;">ABOUT US</div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:32px;color:#1c2226;line-height:1.25;margin-bottom:18px;">24 years of consistency in a demanding industry.</div>
+      <div style="font-size:16px;line-height:1.75;color:#5a6167;">Apyron Technologies India Private Limited is one of India's leading industrial trade houses, serving the steel and power sectors with the quality and reliability our principals demand and our clients deserve.</div>
+      <a href="#about" style="display:inline-block;margin-top:24px;font-size:14px;font-weight:700;color:#3a4550;text-decoration:none;">Learn more about our team →</a>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px;justify-content:center;">
+      <div style="display:flex;justify-content:space-between;border-bottom:1px solid #e8eaeb;padding-bottom:14px;"><span style="color:#5a6167;">Founded</span><span style="font-weight:700;color:#1c2226;font-family:'Libre Franklin',sans-serif;">2001</span></div>
+      <div style="display:flex;justify-content:space-between;border-bottom:1px solid #e8eaeb;padding-bottom:14px;"><span style="color:#5a6167;">Headquarters</span><span style="font-weight:700;color:#1c2226;font-family:'Libre Franklin',sans-serif;">Kolkata, India</span></div>
+      <div style="display:flex;justify-content:space-between;border-bottom:1px solid #e8eaeb;padding-bottom:14px;"><span style="color:#5a6167;">Sectors served</span><span style="font-weight:700;color:#1c2226;font-family:'Libre Franklin',sans-serif;">Steel &amp; Power</span></div>
+      <div style="display:flex;justify-content:space-between;"><span style="color:#5a6167;">Global principals</span><span style="font-weight:700;color:#1c2226;font-family:'Libre Franklin',sans-serif;">5</span></div>
+    </div>
+  </div>
+
+  <!-- CLIENTS TEASER -->
+  <div style="padding:80px 56px;background:#f4f5f5;border-top:1px solid #e8eaeb;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:36px;">
+      <div>
+        <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:16px;">OUR CLIENTS</div>
+        <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:28px;color:#1c2226;">Supplying India's biggest industrial names.</div>
+      </div>
+      <a href="#clients" style="font-size:14px;font-weight:700;color:#3a4550;text-decoration:none;">View all clients →</a>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+      <div style="background:#fff;border-radius:6px;padding:16px 22px;border:1px solid #e8eaeb;"><img src="https://static.wixstatic.com/media/82243f_308efc5ef3584f0891fb0e21c48ff137~mv2.jpg" style="height:52px;" alt="Client logo"></div>
+      <div style="background:#fff;border-radius:6px;padding:16px 22px;border:1px solid #e8eaeb;"><img src="https://static.wixstatic.com/media/82243f_9392a18db6174365a4703350c37bcc01~mv2.png" style="height:38px;" alt="Client logo"></div>
+      <div style="background:#fff;border-radius:6px;padding:16px 22px;border:1px solid #e8eaeb;"><img src="https://static.wixstatic.com/media/82243f_853aab5ce02947a6b7d81c2bddb9ccd9~mv2.jpg" style="height:40px;" alt="Client logo"></div>
+      <div style="background:#fff;border-radius:6px;padding:16px 22px;border:1px solid #e8eaeb;"><img src="https://static.wixstatic.com/media/82243f_ad8033e0d9e5454b9504bb4c5997375d~mv2.jpeg" style="height:44px;" alt="Client logo"></div>
+      <div style="background:#fff;border-radius:6px;padding:16px 22px;border:1px solid #e8eaeb;"><img src="https://static.wixstatic.com/media/82243f_b20a71cf525445349616b79e1443ccd5~mv2.png" style="height:42px;" alt="Client logo"></div>
+    </div>
+  </div></div>
+  <div id="page-about" class="page"><div style="padding:80px 56px 70px;background:#f4f5f5;">
+    <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:20px;">ABOUT US</div>
+    <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:42px;line-height:1.2;color:#1c2226;max-width:760px;">An authorised distributor built on 24 years of technical trust.</div>
+    <div style="font-size:17px;line-height:1.75;color:#5a6167;margin-top:24px;max-width:680px;">Apyron Technologies India is an authorised distributor and channel partner for bearings, seals, lubricants, electrical &amp; automation, and automation projects — working with clients including Steel Authority of India, Vizag Steel, JSW, NTPC, Tata Steel and Nalco.</div>
+  </div>
+
+  <!-- STATS -->
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #e8eaeb;">
+    <div style="padding:36px 56px;border-right:1px solid #e8eaeb;"><div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:32px;color:#3a4550;">2001</div><div style="font-size:14px;color:#5a6167;margin-top:6px;">Founded</div></div>
+    <div style="padding:36px 56px;border-right:1px solid #e8eaeb;"><div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:32px;color:#3a4550;">24+</div><div style="font-size:14px;color:#5a6167;margin-top:6px;">Years of operation</div></div>
+    <div style="padding:36px 56px;border-right:1px solid #e8eaeb;"><div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:32px;color:#3a4550;">5</div><div style="font-size:14px;color:#5a6167;margin-top:6px;">Global principals</div></div>
+    <div style="padding:36px 56px;"><div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:32px;color:#3a4550;">6+</div><div style="font-size:14px;color:#5a6167;margin-top:6px;">Major sector clients</div></div>
+  </div>
+
+  <!-- TEAM -->
+  <div style="padding:90px 56px;">
+    <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:16px;">OUR TEAM</div>
+    <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:32px;color:#1c2226;margin-bottom:48px;">The people behind Apyron.</div>
+
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:28px;">
+      <div>
+        <img src="https://static.wixstatic.com/media/82243f_e6a3c3f54c614e15a30b101b91b25e74~mv2.jpg/v1/crop/x_105,y_471,w_1165,h_1421/fill/w_370,h_451,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_7760.jpg" style="width:100%;aspect-ratio:3/3.6;object-fit:cover;border-radius:6px;margin-bottom:18px;" alt="Nihar Mishra">
+        <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:18px;color:#1c2226;">Nihar Mishra</div>
+        <div style="font-size:13px;font-weight:600;color:#3a4550;margin:4px 0 10px;">Managing Director</div>
+        <div style="font-size:14px;line-height:1.6;color:#5a6167;">Founder of Apyron, focused on business development, growth and liaison with our Principals. 30+ years supporting the industrial sector in Eastern India.</div>
+      </div>
+      <div>
+        <img src="https://static.wixstatic.com/media/82243f_b5fa7d3f6a15483f8e3543e079775914~mv2.jpg/v1/crop/x_0,y_356,w_1149,h_1402/fill/w_370,h_451,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_7766.jpg" style="width:100%;aspect-ratio:3/3.6;object-fit:cover;border-radius:6px;margin-bottom:18px;" alt="Shradha Mishra">
+        <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:18px;color:#1c2226;">Shradha Mishra</div>
+        <div style="font-size:13px;font-weight:600;color:#3a4550;margin:4px 0 10px;">Director</div>
+        <div style="font-size:14px;line-height:1.6;color:#5a6167;">Background in construction project management and marketing; responsible for process and resource management and day-to-day operations.</div>
+      </div>
+      <div>
+        <img src="https://static.wixstatic.com/media/82243f_80e2673bfec146f1b966a4ec8454443c~mv2.jpg/v1/crop/x_101,y_479,w_1155,h_1408/fill/w_370,h_451,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_7762.jpg" style="width:100%;aspect-ratio:3/3.6;object-fit:cover;border-radius:6px;margin-bottom:18px;" alt="Satyabrata Bhattacharyya">
+        <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:18px;color:#1c2226;">Satyabrata Bhattacharyya</div>
+        <div style="font-size:13px;font-weight:600;color:#3a4550;margin:4px 0 10px;">Key Account Manager</div>
+        <div style="font-size:14px;line-height:1.6;color:#5a6167;">24 years with Apyron since incorporation; leads financial management and administration, working closely with NBC and our clients.</div>
+      </div>
+      <div>
+        <img src="https://static.wixstatic.com/media/82243f_3e8e8d9e84e14e559aea022b3c60be45~mv2.jpg/v1/crop/x_104,y_521,w_1054,h_1285/fill/w_370,h_451,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC_7765.jpg" style="width:100%;aspect-ratio:3/3.6;object-fit:cover;border-radius:6px;margin-bottom:18px;" alt="Debasish Sanyal">
+        <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:18px;color:#1c2226;">Debasish Sanyal</div>
+        <div style="font-size:13px;font-weight:600;color:#3a4550;margin:4px 0 10px;">Sales Manager</div>
+        <div style="font-size:14px;line-height:1.6;color:#5a6167;">20+ years with Apyron, responsible for tender and offer management, financial reviews and office management.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRINCIPALS -->
+  <div style="padding:70px 56px;background:#f4f5f5;border-top:1px solid #e8eaeb;">
+    <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:16px;">OUR PRINCIPALS</div>
+    <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:28px;color:#1c2226;margin-bottom:36px;max-width:640px;">Building trusted relationships is key to how we operate.</div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:16px;">
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:6px;padding:24px 18px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;">
+        <img src="https://static.wixstatic.com/media/82243f_66f31d885dfc422ba5585987518e18f6~mv2.png" style="height:40px;" alt="NBC">
+        <div style="font-size:13px;color:#5a6167;">Bearing Solutions</div>
+      </div>
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:6px;padding:24px 18px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;">
+        <img src="https://static.wixstatic.com/media/82243f_d679c59b32f64bc0b66ab063b5b4bdcb~mv2.jpg" style="height:34px;" alt="Freudenberg NOK">
+        <div style="font-size:13px;color:#5a6167;">Seals</div>
+      </div>
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:6px;padding:24px 18px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;">
+        <img src="https://static.wixstatic.com/media/82243f_0a480b79c4a04bf4bfcfb31075d356a9~mv2.png" style="height:30px;" alt="Klüber">
+        <div style="font-size:13px;color:#5a6167;">Lubricants</div>
+      </div>
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:6px;padding:24px 18px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;">
+        <img src="https://static.wixstatic.com/media/82243f_d6fd8b93ebff451a85db9eeaf4a9a3d4~mv2.png" style="height:20px;" alt="Danieli">
+        <div style="font-size:13px;color:#5a6167;">Electrical &amp; Automation</div>
+      </div>
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:6px;padding:24px 18px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;">
+        <img src="https://static.wixstatic.com/media/82243f_35807780ad6949f4b7bef7c8370e5902~mv2.png" style="height:38px;" alt="Rollon">
+        <div style="font-size:13px;color:#5a6167;">Special Bearing Solutions</div>
+      </div>
+    </div>
+  </div></div>
+  <div id="page-products" class="page"><div style="padding:80px 56px 60px;background:#f4f5f5;">
+    <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:20px;">PRODUCTS</div>
+    <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:42px;line-height:1.2;color:#1c2226;max-width:760px;">Five principals. One reliable supply chain.</div>
+    <div style="font-size:17px;line-height:1.75;color:#5a6167;margin-top:24px;max-width:680px;">Bearings, seals, lubricants and automation systems from the world's leading industrial manufacturers — distributed with the technical support your operations depend on.</div>
+  </div>
+
+  <!-- BEARINGS -->
+  <div style="display:grid;grid-template-columns:280px 1fr;gap:56px;padding:70px 56px;border-bottom:1px solid #e8eaeb;">
+    <div style="display:flex;flex-direction:column;align-items:flex-start;gap:18px;">
+      <div style="background:#f4f5f5;border:1px solid #e8eaeb;border-radius:8px;padding:24px;width:100%;box-sizing:border-box;"><img src="https://static.wixstatic.com/media/82243f_66f31d885dfc422ba5585987518e18f6~mv2.png" style="height:56px;" alt="NBC logo"></div>
+    </div>
+    <div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:26px;color:#1c2226;margin-bottom:14px;">Bearings — NBC</div>
+      <div style="font-size:15px;line-height:1.75;color:#5a6167;max-width:720px;">NBC manufactures a wide variety and range of quality bearing products for automotive, industrial, and railway applications. Their assortment includes large diameter special bearings for railways, steel mills, heavy engineering industries and power generation plants, plus axle boxes for railway rolling stock and other allied, special and next-generation products.</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_623884f169d34c088dfc3d368dfbad32.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ NBC Cement Brochure</a>
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_84a215e611e64ddfad21f7ebe7e738d6.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ NBC Power</a>
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_24ad133b93e042589b609ec1ad0495a6.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ NBC Steel Brochure</a>
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_72ae44de95f94b07aef91b4595700876.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ NBC Technical Catalogue</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SPECIAL BEARINGS -->
+  <div style="display:grid;grid-template-columns:280px 1fr;gap:56px;padding:70px 56px;border-bottom:1px solid #e8eaeb;background:#f4f5f5;">
+    <div style="display:flex;flex-direction:column;align-items:flex-start;gap:18px;">
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:8px;padding:24px;width:100%;box-sizing:border-box;"><img src="https://static.wixstatic.com/media/82243f_35807780ad6949f4b7bef7c8370e5902~mv2.png" style="height:56px;" alt="Rollon logo"></div>
+    </div>
+    <div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:26px;color:#1c2226;margin-bottom:14px;">Special Bearings — Rollon by Timken</div>
+      <div style="font-size:15px;line-height:1.75;color:#5a6167;max-width:720px;">Rollon designs and manufactures linear components, actuators and systems for industrial motion, with a special focus on tailored solutions — from linear components, actuators and systems to ball screws and rotational units — globally adopted where product performance, efficiency and reliability are essential.</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_61a34c4318d042b2b394e5d633728c18.pdf" target="_blank" style="font-size:13px;background:#fff;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;border:1px solid #e8eaeb;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ Cross Selling Leaflet</a>
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_898668a1957642c7885616d266da096f.pdf" target="_blank" style="font-size:13px;background:#fff;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;border:1px solid #e8eaeb;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ Nadella Brochure</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEALS -->
+  <div style="display:grid;grid-template-columns:280px 1fr;gap:56px;padding:70px 56px;border-bottom:1px solid #e8eaeb;">
+    <div style="display:flex;flex-direction:column;align-items:flex-start;gap:18px;">
+      <div style="background:#f4f5f5;border:1px solid #e8eaeb;border-radius:8px;padding:24px;width:100%;box-sizing:border-box;"><img src="https://static.wixstatic.com/media/82243f_d679c59b32f64bc0b66ab063b5b4bdcb~mv2.jpg" style="height:48px;" alt="Freudenberg NOK logo"></div>
+    </div>
+    <div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:26px;color:#1c2226;margin-bottom:14px;">Seals — Freudenberg-NOK</div>
+      <div style="font-size:15px;line-height:1.75;color:#5a6167;max-width:720px;">Starting with the Simmerring® seal developed at Freudenberg in 1929, Freudenberg Sealing Technologies has built a diverse, continuously customer-oriented product portfolio — from tailor-made custom solutions up to complete seal packages, meeting international industry approvals and Hygienic Design standards for static, dynamic and special requirements.</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_7487fae5a29d43ce9ca6d20f739879f8.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ Hydraulic Catalogue</a>
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_9fb06488f570446fac60289bf5b39cc7.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ General Industry Product Overview</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- LUBRICANTS -->
+  <div style="display:grid;grid-template-columns:280px 1fr;gap:56px;padding:70px 56px;border-bottom:1px solid #e8eaeb;background:#f4f5f5;">
+    <div style="display:flex;flex-direction:column;align-items:flex-start;gap:18px;">
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:8px;padding:24px;width:100%;box-sizing:border-box;"><img src="https://static.wixstatic.com/media/82243f_0a480b79c4a04bf4bfcfb31075d356a9~mv2.png" style="height:48px;" alt="Klüber logo"></div>
+    </div>
+    <div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:26px;color:#1c2226;margin-bottom:14px;">Lubricants — Klüber Lubrication</div>
+      <div style="font-size:15px;line-height:1.75;color:#5a6167;max-width:720px;">Specialty lubricants from Klüber Lubrication keep drive units, machines and pipe systems running efficiently, sustainably and reliably. Klüber tailors solutions to two core areas — innovation and sustainability — laying the foundation for industry and environment to work hand in hand.</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_ceb750c833df4e53a97948f2c0e3f281.pdf" target="_blank" style="font-size:13px;background:#fff;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;border:1px solid #e8eaeb;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ Klüber Latest Presentation</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ELECTRICAL & AUTOMATION -->
+  <div style="display:grid;grid-template-columns:280px 1fr;gap:56px;padding:70px 56px;">
+    <div style="display:flex;flex-direction:column;align-items:flex-start;gap:18px;">
+      <div style="background:#f4f5f5;border:1px solid #e8eaeb;border-radius:8px;padding:24px;width:100%;box-sizing:border-box;"><img src="https://static.wixstatic.com/media/82243f_d6fd8b93ebff451a85db9eeaf4a9a3d4~mv2.png" style="height:32px;" alt="Danieli logo"></div>
+    </div>
+    <div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:26px;color:#1c2226;margin-bottom:14px;">Electrical &amp; Automation — Danieli</div>
+      <div style="font-size:15px;line-height:1.75;color:#5a6167;max-width:720px;">Danieli Automation provides electrical and automation equipment, plus engineering, for the whole range of Danieli products — designed and quality tested at Danieli Automation's production centres, built on the 3Q concept: Quality, Quantity and Quickness.</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;">
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_1b5415cbcbae4b9aa45905f0adfedbba.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ Centre Line Deviation Sensor</a>
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_c461925a82854e77a877bb22b323b1e1.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ Hot Metal Detector</a>
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_052d3f3593bb429a8df430c4b995202e.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ Infrared Scanner Sensors</a>
+        <a href="https://www.apyronindia.com/_files/ugd/82243f_01f83f03d22b474b9b3ee51a04d12187.pdf" target="_blank" style="font-size:13px;background:#eef0f0;color:#3a4550;font-weight:600;padding:8px 16px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">⬇ General Instruments &amp; Robots</a>
+      </div>
+    </div>
+  </div></div>
+  <div id="page-clients" class="page"><div style="padding:80px 56px 60px;background:#f4f5f5;">
+    <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:20px;">CLIENTS</div>
+    <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:42px;line-height:1.2;color:#1c2226;max-width:760px;">Supplying the backbone of India's steel &amp; power sectors.</div>
+    <div style="font-size:17px;line-height:1.75;color:#5a6167;margin-top:24px;max-width:680px;">We supply to clients across a variety of sectors, working alongside some of the country's largest industrial operators.</div>
+  </div>
+
+  <!-- CLIENT NAMES -->
+  <div style="padding:64px 56px;border-bottom:1px solid #e8eaeb;">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+      <div style="border:1px solid #e8eaeb;border-radius:8px;padding:26px 24px;font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:17px;">Steel Authority of India</div>
+      <div style="border:1px solid #e8eaeb;border-radius:8px;padding:26px 24px;font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:17px;">Vizag Steel</div>
+      <div style="border:1px solid #e8eaeb;border-radius:8px;padding:26px 24px;font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:17px;">JSW</div>
+      <div style="border:1px solid #e8eaeb;border-radius:8px;padding:26px 24px;font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:17px;">NTPC</div>
+      <div style="border:1px solid #e8eaeb;border-radius:8px;padding:26px 24px;font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:17px;">Tata Steel</div>
+      <div style="border:1px solid #e8eaeb;border-radius:8px;padding:26px 24px;font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:17px;">Nalco</div>
+    </div>
+  </div>
+
+  <!-- LOGO GRID -->
+  <div style="padding:70px 56px;background:#f4f5f5;">
+    <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:36px;">CLIENT LOGOS</div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:16px;">
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:8px;padding:28px;display:flex;align-items:center;justify-content:center;height:120px;"><img src="https://static.wixstatic.com/media/82243f_308efc5ef3584f0891fb0e21c48ff137~mv2.jpg" style="max-height:70px;max-width:100%;" alt="Client logo"></div>
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:8px;padding:28px;display:flex;align-items:center;justify-content:center;height:120px;"><img src="https://static.wixstatic.com/media/82243f_9392a18db6174365a4703350c37bcc01~mv2.png" style="max-height:60px;max-width:100%;" alt="Client logo"></div>
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:8px;padding:28px;display:flex;align-items:center;justify-content:center;height:120px;"><img src="https://static.wixstatic.com/media/82243f_853aab5ce02947a6b7d81c2bddb9ccd9~mv2.jpg" style="max-height:60px;max-width:100%;" alt="Client logo"></div>
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:8px;padding:28px;display:flex;align-items:center;justify-content:center;height:120px;"><img src="https://static.wixstatic.com/media/82243f_ad8033e0d9e5454b9504bb4c5997375d~mv2.jpeg" style="max-height:70px;max-width:100%;" alt="Client logo"></div>
+      <div style="background:#fff;border:1px solid #e8eaeb;border-radius:8px;padding:28px;display:flex;align-items:center;justify-content:center;height:120px;"><img src="https://static.wixstatic.com/media/82243f_b20a71cf525445349616b79e1443ccd5~mv2.png" style="max-height:68px;max-width:100%;" alt="Client logo"></div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div style="padding:80px 56px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;">
+    <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:28px;color:#1c2226;max-width:480px;">Looking to become a client, or need a quote?</div>
+    <a href="#contact" style="background:#3a4550;color:#fff;font-weight:600;font-size:15px;padding:16px 32px;border-radius:2px;text-decoration:none;">Get in Touch</a>
+  </div></div>
+  <div id="page-contact" class="page"><div style="padding:80px 56px 60px;background:#f4f5f5;">
+    <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.08em;margin-bottom:20px;">CONTACT US</div>
+    <div style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:42px;line-height:1.2;color:#1c2226;max-width:760px;">Let's talk about your requirements.</div>
+    <div style="font-size:17px;line-height:1.75;color:#5a6167;margin-top:24px;max-width:680px;">Reach out for pricing, technical support or a tender enquiry — our team responds directly.</div>
+  </div>
+
+  <!-- CONTACT GRID -->
+  <div style="display:grid;grid-template-columns:0.9fr 1.1fr;gap:64px;padding:80px 56px;">
+    <div>
+      <div style="font-family:'Libre Franklin',sans-serif;font-weight:700;font-size:22px;color:#1c2226;margin-bottom:28px;">Get in touch</div>
+
+      <div style="display:flex;flex-direction:column;gap:26px;">
+        <div>
+          <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.06em;margin-bottom:8px;">ADDRESS</div>
+          <div style="font-size:16px;color:#1c2226;line-height:1.6;">8/19 Fern Road, Ground Floor,<br>Gariahat, Kolkata, 700019</div>
+        </div>
+        <div>
+          <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.06em;margin-bottom:8px;">EMAIL</div>
+          <div style="font-size:16px;color:#1c2226;">apyronindia@gmail.com</div>
+        </div>
+        <div>
+          <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.06em;margin-bottom:8px;">COMPANY</div>
+          <div style="font-size:16px;color:#1c2226;">Apyron Technologies India Pvt Ltd</div>
+        </div>
+      </div>
+
+      <div style="margin-top:36px;padding-top:28px;border-top:1px solid #e8eaeb;">
+        <div style="font-size:13px;font-weight:700;color:#3a4550;letter-spacing:0.06em;margin-bottom:14px;">OUR PRINCIPALS</div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:15px;color:#5a6167;">
+          <span>NBC Bearings</span><span>Freudenberg - NOK</span><span>Freudenberg - Klüber</span><span>Danieli</span><span>Rollon by Timken</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#f4f5f5;border:1px solid #e8eaeb;border-radius:10px;padding:40px;">
+      <div style="display:flex;flex-direction:column;gap:20px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+          <div>
+            <div style="font-size:13px;font-weight:600;color:#4a5157;margin-bottom:8px;">Name</div>
+            <div style="background:#fff;border:1px solid #d8dbdd;border-radius:4px;height:46px;"></div>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:600;color:#4a5157;margin-bottom:8px;">Company</div>
+            <div style="background:#fff;border:1px solid #d8dbdd;border-radius:4px;height:46px;"></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+          <div>
+            <div style="font-size:13px;font-weight:600;color:#4a5157;margin-bottom:8px;">Email</div>
+            <div style="background:#fff;border:1px solid #d8dbdd;border-radius:4px;height:46px;"></div>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:600;color:#4a5157;margin-bottom:8px;">Phone</div>
+            <div style="background:#fff;border:1px solid #d8dbdd;border-radius:4px;height:46px;"></div>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:13px;font-weight:600;color:#4a5157;margin-bottom:8px;">Message</div>
+          <div style="background:#fff;border:1px solid #d8dbdd;border-radius:4px;height:130px;"></div>
+        </div>
+        <div style="background:#3a4550;color:#fff;font-weight:600;font-size:15px;padding:16px;border-radius:4px;text-align:center;margin-top:8px;">Send Message</div>
+      </div>
+    </div>
+  </div></div>
+
+  <div style="padding:48px 56px 32px;background:#3a4550;">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:32px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,0.12);">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+          <img src="https://static.wixstatic.com/media/82243f_54b2297cdc2c4d8e8a0baf6eeb6345ca~mv2.png" style="height:24px;filter:brightness(0) invert(1);" alt="Apyron logo">
+          <span style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:16px;color:#fff;">APYRON TECHNOLOGIES</span>
+        </div>
+        <div style="font-size:14px;color:#c5c9cc;max-width:320px;line-height:1.6;">8/19 Fern Road, Ground Floor, Gariahat, Kolkata, 700019</div>
+      </div>
+      <div style="display:flex;gap:64px;">
+        <div>
+          <div style="font-size:12px;color:#9ba1a5;letter-spacing:0.06em;margin-bottom:14px;">NAVIGATE</div>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;">
+            <a href="#home" style="color:#e2e8f0;text-decoration:none;">Home</a>
+            <a href="#about" style="color:#e2e8f0;text-decoration:none;">About</a>
+            <a href="#products" style="color:#e2e8f0;text-decoration:none;">Products</a>
+            <a href="#clients" style="color:#e2e8f0;text-decoration:none;">Clients</a>
+            <a href="#contact" style="color:#e2e8f0;text-decoration:none;">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:12px;color:#9ba1a5;letter-spacing:0.06em;margin-bottom:14px;">PRINCIPALS</div>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:#e2e8f0;">
+            <span>NBC Bearings</span><span>Freudenberg - NOK</span><span>Freudenberg - Klüber</span><span>Danieli</span><span>Rollon by Timken</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="padding-top:24px;font-size:13px;color:#9ba1a5;">apyronindia@gmail.com — © 2026 Apyron Technologies India Pvt Ltd</div>
+  </div>
+
+</div>
+
+<script>
+function showPage() {
+  var hash = (location.hash || '#home').slice(1);
+  var valid = ['home','about','products','clients','contact'];
+  if (valid.indexOf(hash) === -1) hash = 'home';
+  document.querySelectorAll('.page').forEach(function(p){ p.classList.remove('active'); });
+  var el = document.getElementById('page-' + hash);
+  if (el) el.classList.add('active');
+  document.querySelectorAll('[data-nav]').forEach(function(a){
+    a.style.color = (a.getAttribute('data-nav') === hash) ? '#3a4550' : '#4a5157';
+  });
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', showPage);
+showPage();
+</script>
+
+</body>
+</html>
